@@ -1,0 +1,13 @@
+geopandas==1.1.0
+pandas==2.3.0
+pyarrow==20.0.0
+prisma==0.11.0
+python-dotenv==1.1.0
+pyyaml==6.0.2
+shapely==2.1.1
+tqdm==4.66.3
+typer==0.16.0
+inquirer==3.4.0
+prisma==0.11.0
+pybiomart==0.2.0
+polars==1.35.2
